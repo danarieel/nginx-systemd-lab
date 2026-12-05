@@ -4,6 +4,11 @@
 
 ---
 
+> **Статус проекта:** legacy-лаборатория. Новые инфраструктурные стенды и связанные сервисные компоненты теперь развиваются централизованно в [`infra-lab`](https://github.com/danarieel/infra-lab). Этот репозиторий сохранён как отдельный учебный пример Nginx и systemd; самостоятельное развитие не планируется.
+>
+> **Project status:** legacy lab. New infrastructure labs and related service components are now developed centrally in [`infra-lab`](https://github.com/danarieel/infra-lab). This repository is retained as a focused Nginx and systemd learning example; standalone development is discontinued.
+
+
 ## Русский
 
 Учебный проект: запуск nginx с кастомным конфигом под управлением systemd, с reverse proxy и автоперезапуском.
